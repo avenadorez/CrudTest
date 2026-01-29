@@ -8,12 +8,23 @@ import java.util.List;
 
 public class Main {
 
-    public static void main(String[] args) throws InterruptedException {
+    static void main() throws InterruptedException {
         ConfiguredDataSource dataSource = new ConfiguredDataSource();
         UserRepository userRepository = new UserRepository(dataSource);
-        List<User> user = userRepository.findAll();
-        System.out.println(user);
-        Thread.sleep(20000);
+        List<User> users = userRepository.FIND_ALL();
+        //User Jamal = new User(1L, "Ubludok", "Obsosov", 23);
+        //User Sanyok = new User(2L, "Sanyok", "Natich", 28);
+        //userRepository.add(Jamal);
+        //userRepository.add(Sanyok);
+        //userRepository.update(Sanyok);
+        //System.out.println(users);
+        //Thread.sleep(20000);
+       // System.out.println(Sanyok);
+        // userRepository.delete(1L);
+        userRepository.FIND_BY_ID(2L);
+        System.out.println(userRepository.FIND_BY_ID(2L));
+
     }
 
 }
+
